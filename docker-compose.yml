@@ -118,19 +118,19 @@ services:
       RCON_PORT: "25575"
       CREATE_CONSOLE_IN_PIPE: "true"
       PLUGINS: |
-        https://download.geysermc.org/v2/projects/geyser/versions/2.12.1/builds/1300/downloads/spigot
+        https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1333/downloads/spigot
         https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot
-        https://cdn.modrinth.com/data/P1OZGk5p/versions/OKm4Zi14/ViaVersion-5.12.3-SNAPSHOT.jar
-        https://cdn.modrinth.com/data/NpvuJQoq/versions/DuSWMuYg/ViaBackwards-5.12.3-SNAPSHOT.jar
-        https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar
+        https://cdn.modrinth.com/data/P1OZGk5p/versions/aXGoTiCg/ViaVersion-5.12.4-SNAPSHOT.jar
+        https://cdn.modrinth.com/data/NpvuJQoq/versions/i6SzUja7/ViaBackwards-5.12.4-SNAPSHOT.jar
+        https://cdn.modrinth.com/data/Vebnzrzj/versions/kDV5uNjT/LuckPerms-Bukkit-5.5.95.jar
         https://cdn.modrinth.com/data/hXiIvTyT/versions/nY6VN1XH/EssentialsX-2.22.0.jar
-        https://cdn.modrinth.com/data/l3Dexbwu/versions/SvYOm8Zu/StellarProtect.jar
+        https://cdn.modrinth.com/data/l3Dexbwu/versions/MjTT7VdQ/StellarProtect.jar
         https://cdn.modrinth.com/data/O4o4mKaq/versions/MtwPHMAS/GriefPrevention.jar
         https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar
-        https://cdn.modrinth.com/data/ayRaM8J7/versions/qZgRzoYs/VaultUnlocked-2.20.3.jar
+        https://cdn.modrinth.com/data/ayRaM8J7/versions/m3BBeOb5/VaultUnlocked-2.21.0.jar
         https://cdn.modrinth.com/data/fALzjamp/versions/RBuKjN4k/Chunky-Paper-1.5.66.jar
-        https://cdn.modrinth.com/data/swbUV1cr/versions/uHQIrUdf/bluemap-5.29-paper.jar
-        https://cdn.modrinth.com/data/wJQfHhxh/versions/atygmVru/Plan-5.9-dev-build-3786.jar
+        https://cdn.modrinth.com/data/swbUV1cr/versions/wTJt3v7t/bluemap-5.31-paper.jar
+        https://cdn.modrinth.com/data/wJQfHhxh/versions/qpv50x7z/Plan-5.9-build-3904.jar
     volumes:
       - minecraft_data:/data
 

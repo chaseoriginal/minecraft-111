@@ -43,11 +43,29 @@ published port 8804 but the image never bound it, so nothing was served.
 
 | Component | Version | Why |
 |---|---|---|
-| Minecraft Java | **26.3** | latest **stable** release (26.4 is snapshot-only) |
-| Paper | 26.3 build 249 | latest stable Paper build |
+| Minecraft Java | **26.3** | latest **stable** release (26.4 is rc-only) |
+| Paper | 26.3 build 273 | latest stable Paper build (2026-12-01) |
 | Java runtime | **java25** | Paper 26.3 declares `java.version.minimum: 25` |
-| Geyser | 2.12.1 build 1300 | declares Java 26.3 + Bedrock 26.40-26.63 support |
+| Geyser | 2.12.2 build 1333 | declares Java 26.3 + Bedrock 26.40-26.70 support |
 | Floodgate | 2.2.5 build 141 | 26.3-aware |
+
+### Plugin versions
+
+| Plugin | Version | Note |
+|---|---|---|
+| Geyser | 2.12.2 build 1333 | Bedrock 26.40-26.70, Java 26.3 |
+| Floodgate | 2.2.5 build 141 | latest |
+| ViaVersion | 5.12.4-SNAPSHOT | |
+| ViaBackwards | 5.12.4-SNAPSHOT | |
+| LuckPerms | 5.5.95 | |
+| EssentialsX | 2.22.0 | logs an "unsupported server version" complaint but works |
+| StellarProtect | 2.0.3 | CoreProtect-compatible fork |
+| GriefPrevention | 16.18.8 | |
+| PlaceholderAPI | 2.12.3 | |
+| VaultUnlocked | 2.21.0 | Vault-compatible API |
+| Chunky | 1.5.66 | pregenerator |
+| BlueMap | 5.31 (paper build) | |
+| Plan | 5.9 build 3904 | Player Analytics dashboard on 8804 |
 
 `api.papermc.io/v2` is sunset; use `fill.papermc.io/v3` to resolve builds.
 
