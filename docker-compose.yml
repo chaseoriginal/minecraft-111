@@ -76,7 +76,7 @@ services:
       - minecraft_data:/data
 
   minecraft:
-    image: itzg/minecraft-server:java25@sha256:5942d0405e80b59d1116455587bbf5cfbc6d200bcb0d708e608eff5e89505867
+    image: itzg/minecraft-server:java25@sha256:6225a48a0a84e68df687d1c521397a895902f9130da9d017f1ba66f8e76f042a
     depends_on:
       config-init:
         condition: service_completed_successfully
